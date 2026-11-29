@@ -1,0 +1,21 @@
+agentscope-core/src/main/java/io/agentscope/core/ReActAgent.java
+  s_3e73fd977e08f5::t_5712503d10ab28 3816-3825,3869-3870
+agentscope-core/src/test/java/io/agentscope/core/agent/ReActAgentToolChunkCorrelationTest.java
+  s_3e73fd977e08f5::t_4c7c3121f2e0cb 1-150
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e9f92f3576d0e5d539f510047fef35403f489156",
+  "prompts": {},
+  "sessions": {
+    "s_3e73fd977e08f5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22596-fa5a-7fc1-bf14-04923b994ab0",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "balloon72 <96562725+balloon72@users.noreply.github.com>"
+    }
+  }
+}
