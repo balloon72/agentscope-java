@@ -1,0 +1,24 @@
+agentscope-core/src/main/java/io/agentscope/core/ReActAgent.java
+  s_9f156fea7be74e::t_da18d440a4b985 6255-6263
+agentscope-core/src/test/java/io/agentscope/core/agent/JournalMirrorCrossInstanceCasTest.java
+  s_9f156fea7be74e::t_cfd17ccfd354b2 247,251-253,255,272
+  s_9f156fea7be74e::t_da18d440a4b985 22-23,27,39,196-246,248-250,254,256-271,273-301,303-308,326-327,333
+  s_9f156fea7be74e::t_91362abc97c8ef 328-332
+  s_9f156fea7be74e::t_6ed7812c1022e2 334
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e0b700f212a69882c5a3d5f3f960341d802a6a56",
+  "prompts": {},
+  "sessions": {
+    "s_9f156fea7be74e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23003-3d90-7942-93af-229c5981da8a",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "hanmo1 <hanmo1@lenovo.com>"
+    }
+  }
+}
