@@ -1,0 +1,22 @@
+agentscope-core/src/main/java/io/agentscope/core/ReActAgent.java
+  s_3e73fd977e08f5::t_60ef5d4ae49d17 651-652,660,868,871-873,6291-6292,6295-6298,6301-6311,6581-6584
+  s_3e73fd977e08f5::t_ec54569e6bec41 6299-6300
+agentscope-core/src/test/java/io/agentscope/core/agent/JournalMirrorCrossInstanceCasTest.java
+  s_3e73fd977e08f5::t_9c867456170bdd 1-266
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "dbad8cbe676275fdd12b93afd3abed6b48ce33af",
+  "prompts": {},
+  "sessions": {
+    "s_3e73fd977e08f5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22596-fa5a-7fc1-bf14-04923b994ab0",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "balloon72 <96562725+balloon72@users.noreply.github.com>"
+    }
+  }
+}
