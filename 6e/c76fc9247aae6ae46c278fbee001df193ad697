@@ -1,0 +1,402 @@
+agentscope-core/src/main/java/io/agentscope/core/ReActAgent.java
+  s_9f156fea7be74e::t_15e3bf12e95a7e 179,630,655,665-668,873,973-986,988-1029,1034-1040,3826-3835,3879-3880
+  s_9f156fea7be74e::t_e1b8593e7d39d6 6276,6313
+agentscope-core/pom.xml
+  s_9f156fea7be74e::t_3a28d938d00164 57-60,202-212,224-229
+agentscope-core/src/main/java/io/agentscope/core/agent/AgentExecutionHost.java
+  s_9f156fea7be74e::t_354583d138af49 18,25,28,54-74
+agentscope-core/src/main/java/io/agentscope/core/journal/InvocationRecorder.java
+  s_9f156fea7be74e::t_ecba606436a56a 27,56,58-62,67,84-85,136,146-154,298-301,437,441-466,483-498,500,503,511,515,521-546,548,570,621-624,668,834-847,850-851,855-897,985-1024,1059-1069,1072,1087,1186-1195,1200-1211,1219-1220,1224,1228-1229,1240,1242
+agentscope-core/src/main/java/io/agentscope/core/journal/JournalProjection.java
+  s_9f156fea7be74e::t_829eafa5f45960 57
+agentscope-core/src/main/java/io/agentscope/core/journal/JournalSchedulers.java
+  s_9f156fea7be74e::t_4a8705451c5090 18,30-34,52-68
+agentscope-core/src/main/java/io/agentscope/core/journal/RecordedModelRequests.java
+  s_9f156fea7be74e::t_d3c574bb186e9d 25-31,40,43-44,46-50,54,69-83,87-88,90,93-94,109-129,138-139,148-152,181,194-199
+agentscope-core/src/main/java/io/agentscope/core/journal/RecordedModels.java
+  s_9f156fea7be74e::t_fbca51f1049f96 143-150,154-171,177-182,202-203,207-214,230-231,244-267,291
+agentscope-core/src/main/java/io/agentscope/core/journal/ThreadInteractions.java
+  s_9f156fea7be74e::t_9bd5efa5a63899 54
+agentscope-core/src/main/java/io/agentscope/core/journal/ThreadJournal.java
+  s_9f156fea7be74e::t_825a5e21a6f4fd 21,46-63,123-127
+agentscope-core/src/main/java/io/agentscope/core/model/GenerateOptions.java
+  s_9f156fea7be74e::t_1612aa4af16545 512-513,526-546
+agentscope-core/src/main/java/io/agentscope/core/model/Model.java
+  s_9f156fea7be74e::t_2f7b5e3292c266 44-52
+agentscope-core/src/main/java/io/agentscope/core/model/ModelContextWindows.java
+  s_9f156fea7be74e::t_5a59ee2ba3998c 49
+agentscope-core/src/main/java/io/agentscope/core/model/transport/HttpTransportConfig.java
+  s_9f156fea7be74e::t_d2ec6369e71349 88-90,101-103,114-116
+agentscope-core/src/main/java/io/agentscope/core/model/transport/HttpTransportFactory.java
+  s_9f156fea7be74e::t_cc57290f6344eb 81-82,90-91
+agentscope-core/src/main/java/io/agentscope/core/model/transport/ProxyConfig.java
+  s_9f156fea7be74e::t_0d7f073ca6caf5 133
+agentscope-core/src/main/java/io/agentscope/core/model/transport/ProxyType.java
+  s_9f156fea7be74e::t_5cd45cb5cf8b8e 43
+agentscope-core/src/main/java/io/agentscope/core/model/transport/ReactorNettyHttpTransport.java
+  s_9f156fea7be74e::t_c408f3de550519 1-435
+agentscope-core/src/main/java/io/agentscope/core/tool/ToolExecutor.java
+  s_9f156fea7be74e::t_b03e588c1aa22b 381
+agentscope-core/src/main/java/io/agentscope/core/tool/mcp/McpTool.java
+  s_9f156fea7be74e::t_05b6c029848c51 61-62,462,486,488-489
+agentscope-core/src/main/java/io/agentscope/core/tool/mcp/McpToolResultCustomizer.java
+  s_9f156fea7be74e::t_46d147119fc6b2 25-26,48-51,63-64
+agentscope-core/src/test/java/io/agentscope/core/agent/ReActAgentToolChunkCorrelationTest.java
+  s_9f156fea7be74e::t_943c606cf129ec 16,19,21-38,41,43,45-47,50-68,70-87,91-102,105-109,112-113,116-117,120-127,130-148
+agentscope-core/src/test/java/io/agentscope/core/journal/InvocationRecorderAsyncCommitTest.java
+  s_9f156fea7be74e::t_9154acf765d25f 20,44,94-117
+agentscope-core/src/test/java/io/agentscope/core/journal/ReActThreadJournalTest.java
+  s_9f156fea7be74e::t_4496ece684f376 24,93-136
+agentscope-core/src/test/java/io/agentscope/core/journal/RecordedModelRequestsTest.java
+  s_9f156fea7be74e::t_809d5d3a6df325 19,22,45,48-49,51-52,58-59,91-94,112-115,125-126,183-342
+agentscope-core/src/test/java/io/agentscope/core/model/GenerateOptionsTest.java
+  s_9f156fea7be74e::t_c82ffcedad1258 359-380
+agentscope-core/src/test/java/io/agentscope/core/model/ModelContextWindowsTest.java
+  s_9f156fea7be74e::t_7431a0068648ba 44
+agentscope-core/src/test/java/io/agentscope/core/model/transport/HttpTransportFactoryTest.java
+  s_9f156fea7be74e::t_bb05591bc82861 53-54
+agentscope-core/src/test/java/io/agentscope/core/model/transport/ReactorNettyHttpTransportTest.java
+  s_9f156fea7be74e::t_d409be9c2a1fdb 1-429
+agentscope-core/src/test/java/io/agentscope/core/tool/mcp/McpToolResultMetaTest.java
+  s_9f156fea7be74e::t_5f1b9a013d8d6d 176,180-186,189-190,196
+agentscope-dependencies-bom/pom.xml
+  s_9f156fea7be74e::t_9e8ec03ce58524 74,84,121,170-178,472-476
+agentscope-distribution/agentscope-all/pom.xml
+  s_9f156fea7be74e::t_6f1b88e6a7e892 500-509
+agentscope-durable/README.md
+  s_9f156fea7be74e::t_ef3b3baa72830a 169-172
+agentscope-durable/durable-adapters/durable-adapter-harness-agentscope/src/main/java/io/agentscope/durable/agentscope/AgentScopeAdapter.java
+  s_9f156fea7be74e::t_403f2df8e48a89 53,103-108,128-129,139-141,160-161,164,169-170,172-173,192-193,278,361,363-366,371,374,376,398,417,465-471,477,495-503,507,509,514-515,520-526,545,551,566,572,620,646,655-656,659-662,672-674,679-680,692-695,698-706,715-738,740,759-761,765-766,774-775,905
+agentscope-durable/durable-adapters/durable-adapter-harness-agentscope/src/main/java/io/agentscope/durable/agentscope/AgentScopeExecutionHost.java
+  s_9f156fea7be74e::t_f929c069a7a4a7 25,41,47,61,77-78,85,97-98,117-123,125-154,156-174,176,191-202,215-233,237-238,250-254,257,291,301-304,353-354,361,395-398,444,451-453,462-463,478-480,498,511,526-547,549-610,612-631,645-660,668-669,680-693,705,717,721,724,726-730,736,741,749,754,761-786,792-793,807-813,830,834
+agentscope-durable/durable-adapters/durable-adapter-harness-agentscope/src/main/java/io/agentscope/durable/agentscope/AgentScopeMessageEvents.java
+  s_9f156fea7be74e::t_cbfadeac361282 20,58-63,69,71-79,82,87,100-103,111,124-127,131-135,137,139,141-146,149-156,161,163,167,175-181,190-244,273,275,279
+agentscope-durable/durable-adapters/durable-adapter-harness-agentscope/src/main/java/io/agentscope/durable/agentscope/AgentScopeMessages.java
+  s_9f156fea7be74e::t_fc3a200b9628a6 27,66-80
+agentscope-durable/durable-adapters/durable-adapter-harness-agentscope/src/main/java/io/agentscope/durable/agentscope/AgentScopeToolEvents.java
+  s_9f156fea7be74e::t_128be3e242ad2e 21,203-215,217-219,221-223,237-238,249
+agentscope-durable/durable-adapters/durable-adapter-harness-agentscope/src/main/java/io/agentscope/durable/agentscope/BackendThreadJournal.java
+  s_9f156fea7be74e::t_6e8a0c9b4ad690 52,54,76-97,100-102,106,112-117,122-124,133-137,144-156,165-166,169-171,173,178-194,237-241,245-246,249,252,256,261,276,285-286,320,327-328,333-336,341,376-382,468-482,504-507,509,511-515,517,519-531,534-535,537,545-549,552-557,559-564,650-688,690-691,701-705,707-708,730
+agentscope-durable/durable-adapters/durable-adapter-harness-agentscope/src/main/java/io/agentscope/durable/agentscope/DurableWorkspaceStore.java
+  s_9f156fea7be74e::t_fe563094590e8a 27,40-76,79,83-87,91-93,100-151,160,175-189,194-199,205-208,217-220,228-230
+agentscope-durable/durable-adapters/durable-adapter-harness-agentscope/src/main/java/io/agentscope/durable/agentscope/ModelCapture.java
+  s_9f156fea7be74e::t_ed05b20b02f79a 51-55,120-122,126-139
+agentscope-durable/durable-adapters/durable-adapter-harness-agentscope/src/main/java/io/agentscope/durable/agentscope/ModelWorker.java
+  s_9f156fea7be74e::t_7a22007a80dde7 18-21,23,27-28,34-35,42,51-61,83-93,152,162,171-173,179-180,182-186,188,190,193,199-205,208,217-218,223,231-284
+agentscope-durable/durable-adapters/durable-adapter-harness-agentscope/src/main/java/io/agentscope/durable/agentscope/PreparationScheduler.java
+  s_9f156fea7be74e::t_8e7b0a543b6cdf 1-74
+agentscope-durable/durable-adapters/durable-adapter-harness-agentscope/src/main/java/io/agentscope/durable/agentscope/PreparationTiming.java
+  s_9f156fea7be74e::t_62448ffef6537c 1-46
+agentscope-durable/durable-adapters/durable-adapter-harness-agentscope/src/main/java/io/agentscope/durable/agentscope/QueuedModelRequest.java
+  s_9f156fea7be74e::t_53f2483408f5bd 31,39-44,73-79
+agentscope-durable/durable-adapters/durable-adapter-harness-agentscope/src/main/java/io/agentscope/durable/agentscope/ToolHookJournal.java
+  s_9f156fea7be74e::t_fe716ddd2f6584 79
+agentscope-durable/durable-adapters/durable-adapter-harness-agentscope/src/main/java/io/agentscope/durable/codec/agentscope/AgentScopeCheckpoints.java
+  s_9f156fea7be74e::t_efa1c6104c45da 81
+agentscope-durable/durable-adapters/durable-adapter-harness-agentscope/src/main/java/io/agentscope/durable/codec/agentscope/DurableEventSchemas.java
+  s_9f156fea7be74e::t_7a591c554292a6 21-22,87-92
+agentscope-durable/durable-adapters/durable-adapter-harness-agentscope/src/test/java/io/agentscope/durable/agentscope/AgentScopeAdapterTest.java
+  s_9f156fea7be74e::t_b5c33888cc4942 25,29-30,36,74,119,122,268-293,419-423,544-550,1379-1382,1406-1422,1764-1766,1781-1784,1794-1796,1804-1806,1810-1813,1819,1822-1835,1840-1843,1850-1860,1867-1933,2344,2346-2378,2384,2386-2389,2392,2394-2404,2427-2430,2437,2798-2800,2854,2868,2870-2874,2941-2943,3316-3330,3333
+agentscope-durable/durable-adapters/durable-adapter-harness-agentscope/src/test/java/io/agentscope/durable/agentscope/AgentScopeExecutionHostSchedulingTest.java
+  s_9f156fea7be74e::t_1a02b2c0f5ac39 1-217
+agentscope-durable/durable-adapters/durable-adapter-harness-agentscope/src/test/java/io/agentscope/durable/agentscope/ModelWorkerTest.java
+  s_9f156fea7be74e::t_da5294545322b5 20,37,43-44,67,74,85,116,124-125,127,147-160,163,180-186,195,206-211,222-228,243-245,248,250-251,255,294-301,386-401,407,421-424,439,444-447,450,484-485,520,526,529,536
+agentscope-durable/durable-adapters/durable-adapter-harness-agentscope/src/test/java/io/agentscope/durable/agentscope/QueuedModelProtocolValidationTest.java
+  s_9f156fea7be74e::t_054f3e4ac2196b 118-128
+agentscope-durable/durable-adapters/durable-adapter-harness-agentscope/src/test/java/io/agentscope/durable/agentscope/QueuedModelRecoveryTest.java
+  s_9f156fea7be74e::t_9b79a55e97693b 38-40,42-44,87,89-92,137-144,147-186,193-197,199,203,205-206,219,227-228,233-238,241-246
+agentscope-durable/durable-adapters/durable-adapter-harness-agentscope/src/test/java/io/agentscope/durable/codec/agentscope/AgentScopeCheckpointsTest.java
+  s_9f156fea7be74e::t_cf6c0afcfd9210 72,101
+agentscope-durable/durable-runtime/src/main/java/io/agentscope/durable/BatchDispatchExecutor.java
+  s_9f156fea7be74e::t_42967e27fe09ae 19,28
+agentscope-durable/durable-runtime/src/main/java/io/agentscope/durable/DelegationExecutor.java
+  s_9f156fea7be74e::t_5bee73d73ee605 100-104
+agentscope-durable/durable-runtime/src/main/java/io/agentscope/durable/DurableMessages.java
+  s_9f156fea7be74e::t_4371e475286011 88-92,95-99
+agentscope-durable/durable-runtime/src/main/java/io/agentscope/durable/DurableOperations.java
+  s_9f156fea7be74e::t_376619072360ef 185-213
+agentscope-durable/durable-runtime/src/main/java/io/agentscope/durable/DurableRuntime.java
+  s_9f156fea7be74e::t_43c5c4faeed739 28,42,68,74-79,129,137-179,182-183,197-237,260,284,287,309-315,579,582-583,590,652-655,687,708-717,785,808,810-814,822-831,833,865,873,893,898-903,908,912,916,920,924-927,932,936-939,948-985,987,991,1039-1042,1054-1059,1066-1079,1084-1095,1100,1126-1128,1146,1148,1150,1152-1154,1165,1168-1169,1172-1174,1176-1178,1272,1286,1308,1313-1324,1452
+agentscope-durable/durable-runtime/src/main/java/io/agentscope/durable/DurableSession.java
+  s_9f156fea7be74e::t_4ed17008de1d59 122,125-128,153
+agentscope-durable/durable-runtime/src/main/java/io/agentscope/durable/DurableThread.java
+  s_9f156fea7be74e::t_acf343348e5771 149-150
+agentscope-durable/durable-runtime/src/main/java/io/agentscope/durable/DurableTypes.java
+  s_9f156fea7be74e::t_36bb9cd433df7f 48,393-402,408-409,534-549,988-998,1003-1010,1105-1110,1140-1141,1185-1193,1202-1222
+agentscope-durable/durable-runtime/src/main/java/io/agentscope/durable/EventProjection.java
+  s_9f156fea7be74e::t_7f904ec9b9210e 72,94,120-123,179,218,239,241,296,304,328
+agentscope-durable/durable-runtime/src/main/java/io/agentscope/durable/EventStreamOptions.java
+  s_9f156fea7be74e::t_4925374cf922d1 31,37,41-42,44,67,74-75,80,91-96
+agentscope-durable/durable-runtime/src/main/java/io/agentscope/durable/ExecutionThreads.java
+  s_9f156fea7be74e::t_27c75576a58741 1-64
+agentscope-durable/durable-runtime/src/main/java/io/agentscope/durable/HarnessContext.java
+  s_9f156fea7be74e::t_b1c375f0d6277f 23,28-30,35-36,38,47-51,54,71-88,94-96,108-117,119-120,122-123,126-133,135-137,155-203,222-226,228,230,232-241,244-245,249-258,303-307
+agentscope-durable/durable-runtime/src/main/java/io/agentscope/durable/InvocationRecords.java
+  s_9f156fea7be74e::t_0284995722233a 18,37,72-87,356-361,369-370,405-413
+agentscope-durable/durable-runtime/src/main/java/io/agentscope/durable/LivePreviewState.java
+  s_9f156fea7be74e::t_a03ba49b7ce74b 20-21,23-24,33-50,54-55,76-124
+agentscope-durable/durable-runtime/src/main/java/io/agentscope/durable/ModelExecutionStore.java
+  s_9f156fea7be74e::t_5da02012efba9f 18,36-37
+agentscope-durable/durable-runtime/src/main/java/io/agentscope/durable/ModelExecutions.java
+  s_9f156fea7be74e::t_945cfa5a8f67ff 31-34,70,72,76-81
+agentscope-durable/durable-runtime/src/main/java/io/agentscope/durable/NotifyingSessionBackend.java
+  s_9f156fea7be74e::t_33c1301a726910 38,40,62,69,75-76,91-96,124,126-127,129,133-145,147-149,257-263,265-273,275,300,304-335,410-412,417-419,425,432,466-480,483-490,512-526,528-536,545-549,605-610,622-641,681-700
+agentscope-durable/durable-runtime/src/main/java/io/agentscope/durable/SessionBackend.java
+  s_9f156fea7be74e::t_af48c46b4b333c 22,25,35,37,58,70-71,108,160-187,233-241,249-259,261,265,289-296,309-314,317-321,327-329,332-372,376-383,416-418,423-442,463-464,467-468,471-472,484-485
+agentscope-durable/durable-runtime/src/main/java/io/agentscope/durable/SessionEventCursor.java
+  s_9f156fea7be74e::t_8e5ba5803502b0 18-24,26-28,30,32-37,40-51,54-59
+agentscope-durable/durable-runtime/src/main/java/io/agentscope/durable/SessionEventStream.java
+  s_9f156fea7be74e::t_6429f655b47bd3 49,58,89-93,163
+agentscope-durable/durable-runtime/src/main/java/io/agentscope/durable/SessionEventSubscription.java
+  s_9f156fea7be74e::t_ef0bfc1ae52fe6 41-42,67-68,76-78,90,99,155-156,200,208
+agentscope-durable/durable-runtime/src/main/java/io/agentscope/durable/SessionResources.java
+  s_9f156fea7be74e::t_ee7be88b1bfc0d 21,30-42,45-54,65-66
+agentscope-durable/durable-runtime/src/main/java/io/agentscope/durable/SessionStreamEvent.java
+  s_9f156fea7be74e::t_7f13cb96c0d46b 80,99,102-104
+agentscope-durable/durable-runtime/src/main/java/io/agentscope/durable/TransactionalModelExecutionStore.java
+  s_9f156fea7be74e::t_00fc01d0814429 27,29,42-43,45,52-53,57,59,71,73,81,94-114,130,132,137,146,160,182-195,197-213,215,224,226,228-229,236-244,250-253,258-262,290
+agentscope-durable/durable-runtime/src/main/java/io/agentscope/durable/TransactionalSessionBackend.java
+  s_9f156fea7be74e::t_9f142e30634573 23,48,50,81,108,110,114,120,124,127,130,140-148,154,177-182,189,246,252-254,259-260,264,278,282,285-286,288-289,311,318,330-334,348,392,398,403,406,415-418,433-434,436-447,453,480-488,502-514,516-517,520,522-583,587-620,623,643-648,651-664,675-681,685-686,689-690,734-758,761-762,765-766,771,791-802,816-819,857,864-866,871,877,889-891,919-927,941-977,995-996,1002,1006-1007,1043,1055,1071,1075,1077-1078,1082-1083,1091,1095-1096,1098-1099,1103-1104,1139,1152-1156,1158,1171-1174,1209,1212-1213,1323-1329,1353-1359,1375-1378,1441-1443,1451,1456,1491,1542-1546,1551,1557,1562-1563,1565-1567,1574,1580,1585-1586,1589-1590,1592-1593,1601,1610,1616,1618-1619,1621-1622,1627,1629,1646,1655-1665,1667-1670,1683,1693-1701,1706,1709-1712,1716-1729,1736,1740,1745-1750,1775,1777-1778,1781,1785,1787,1789-1792,1798-1799,1810-1826,1831-1859,1861,1864-1870,1874-1878,1881-1885,1887,1900-1901,1983-1984,1986-2019,2024,2028-2032,2037-2048,2051-2061,2063,2065,2068-2102,2104-2105,2107-2112,2114,2117-2142,2150,2156,2173,2194-2197,2207,2221,2248,2293,2297,2301,2306,2310-2312,2314-2315,2317,2322,2330-2333,2344,2348,2354-2363,2392-2394,2399-2402,2414-2417,2420-2424,2427-2451,2458,2466-2475,2480-2495,2498,2504,2525,2544-2546,2557-2561,2575,2579-2582,2590,2600,2616,2624-2627,2630,2639,2643,2652-2654,2678-2679,2682,2691,2703-2720,2723-2731,2733-2750,2753-2868,2872-2888,2895-2897,2899-2907,2912,2930-2935,2963-3022,3024-3026,3061,3094-3107,3109-3111,3113-3181,3193,3258,3287,3301-3339,3342-3343,3345-3399,3401,3405-3427,3430-3466,3468,3474,3478-3481,3499,3512-3513,3589,3623,3727,3787-3790,3792-3793,3795,3819-3821,3845-3846,3848,3850-3868,3872,3874,3876-3879,3881-3887,3890-3893,3898,3900,3902-3904,3906-3908,3912-3913,3915,3924-4174,4179-4188,4193-4199,4206-4214,4227,4243,4252-4253,4260-4261,4269,4317,4323,4325-4326,4329-4331,4336,4357-4358,4401-4402,4413-4414,4434-4435,4438,4538-4540,4571,4633,4643-4661,4688-4692,4694,4698,4713-4716,4725-4726,4738-4743,4748,4756
+agentscope-durable/durable-runtime/src/main/java/io/agentscope/durable/TurnDispatch.java
+  s_9f156fea7be74e::t_f661feef86d2ba 18,27,32,51
+agentscope-durable/durable-runtime/src/main/java/io/agentscope/durable/TurnScheduler.java
+  s_9f156fea7be74e::t_c32b1f14e42a54 19-20,32-51,57-61,64-66,74-78
+agentscope-durable/durable-runtime/src/main/java/io/agentscope/durable/TurnSignal.java
+  s_9f156fea7be74e::t_9a679191cd3edf 20,23-32,35,38
+agentscope-durable/durable-runtime/src/main/java/io/agentscope/durable/store/ModelOutputStore.java
+  s_9f156fea7be74e::t_fa59f55b15a9e6 19,24,27,29-30
+agentscope-durable/durable-runtime/src/main/java/io/agentscope/durable/store/ObjectModelOutputStore.java
+  s_9f156fea7be74e::t_810257717e31a3 20,24,33-34,36,40,44
+agentscope-durable/durable-runtime/src/main/java/io/agentscope/durable/store/RecordObjectStore.java
+  s_9f156fea7be74e::t_64b6ef72f963f7 70
+agentscope-durable/durable-runtime/src/main/java/io/agentscope/durable/store/RecordStore.java
+  s_9f156fea7be74e::t_13f9ba3fa6b5b4 38-40,42-50,55-57,62-80,92-107
+agentscope-durable/durable-runtime/src/main/java/io/agentscope/durable/store/TransactionMap.java
+  s_9f156fea7be74e::t_733c79ace48570 34,42,46-49,53,57-62,71,75-79,89-99,101
+agentscope-durable/durable-runtime/src/test/java/io/agentscope/durable/DurableProtocolTest.java
+  s_9f156fea7be74e::t_18ccf0ed916d28 28,30,153-189
+agentscope-durable/durable-runtime/src/test/java/io/agentscope/durable/EventProjectionTest.java
+  s_9f156fea7be74e::t_92905527cdce08 216
+agentscope-durable/durable-runtime/src/test/java/io/agentscope/durable/ExecutionThreadsTest.java
+  s_9f156fea7be74e::t_0d19209f28b7c7 1-79
+agentscope-durable/durable-runtime/src/test/java/io/agentscope/durable/SessionStreamEventTest.java
+  s_9f156fea7be74e::t_dcba948572bb1a 33-36,46-47,117,125,150,157-272
+agentscope-durable/durable-runtime/src/test/java/io/agentscope/durable/contract/SessionBackendContract.java
+  s_9f156fea7be74e::t_5680acb4c63939 86,92,94,96-97,148-196,233-322,416,437,441-442,514-531,592-596,602,621-624,730,735-791,1680,1817,1865,1885,1919-1921,2000-2002,2069-2072,2077-2078,2090-2093,2171-2245,2269-2274,2288-2338,2360-2361,2363-2368,2371,2437,2455,2457,2468-2469,2471-2474,2477-2504,2808,2817-2964,3142-3143,3146,3178,4186,4199
+agentscope-durable/durable-runtime/src/test/java/io/agentscope/durable/contract/UserApiContract.java
+  s_9f156fea7be74e::t_aba45f9e2fa397 60-61,128,137,163,178,181,205,207-209,212-214,218-238,320,328-329,361-362,378-380,385-387,393,395,399,409,446,461-469,477-478,505-523,616,775,781,857,1189,1353,1455,1458,1461-1466,1473-1479,1481
+agentscope-durable/durable-worker/src/main/java/io/agentscope/durable/worker/BatchExecutor.java
+  s_9f156fea7be74e::t_b1a11dca49b372 58-60,68-69,71,97-98,100-101,187-188
+agentscope-durable/durable-worker/src/main/java/io/agentscope/durable/worker/ExecutionStore.java
+  s_9f156fea7be74e::t_8eedde148c7f9b 81-82,87-88,90-91
+agentscope-durable/durable-worker/src/main/java/io/agentscope/durable/worker/QueuedExecutor.java
+  s_9f156fea7be74e::t_f34bd3a1c3bda3 23,26,69,82-83,85,99,102-103,106-107,110,113-114,116-117,128-130,146-147,152-195,225,235-236,241-243,246-268,271-281,283,285-312,347-349,352,357,372-376,383-384
+agentscope-durable/durable-worker/src/main/java/io/agentscope/durable/worker/TransactionalExecutionStore.java
+  s_9f156fea7be74e::t_feaa51626a0bc0 68-69,71,101-102,104-105,120-123,126-151,164,166,216-219,225,259,274,289-291,296-303,307-311,313,315-325,353,384,513,518-526,534-541,559,561,568,574,578,581,594,692
+agentscope-durable/durable-worker/src/main/java/io/agentscope/durable/worker/WorkerRuntime.java
+  s_9f156fea7be74e::t_09fa37532ce33d 26,152,154-155,159,164-175,261-262,273-274,363,378,396,410,423,622,624,629,631-632
+agentscope-durable/durable-worker/src/test/java/io/agentscope/durable/worker/QueuedExecutorTest.java
+  s_9f156fea7be74e::t_c2aa205eac2947 19,24-25,28,32,69-71,74,107,122-196,243-268,308,345-346,349,470,472,491,493-500,503-504,506,512,541-542,765,824-867
+agentscope-durable/durable-worker/src/test/java/io/agentscope/durable/worker/WorkerRuntimeTest.java
+  s_9f156fea7be74e::t_58b024965dce55 95,142,244,301,306-307,329,484-485,487,598
+agentscope-durable/protocol/README.md
+  s_9f156fea7be74e::t_a4efce10026ee5 257,261,312-315,325-327,336-337,345-349,351-356,366-367
+agentscope-durable/protocol/projection-vector.json
+  s_9f156fea7be74e::t_8650d0d144e2e7 28,49,70,112,116-117
+agentscope-durable/protocol/public-interaction-contract.en.md
+  s_9f156fea7be74e::t_5f2f28d1bd279f 79-82,84,116-117,139,157-160,188-191,220-221,226,249-252,258-265,272-273,289-291,381-385,391-392
+agentscope-durable/protocol/public-interaction-contract.md
+  s_9f156fea7be74e::t_26b7d9958f0248 74-76,78,100,120,138-139,165-168,194-195,198,218-220,226-232,236-237,253-254,332-335,340
+agentscope-durable/protocol/schema.json
+  s_9f156fea7be74e::t_1a4343ee12ed94 706-709,1017,1172,2135,2182,2337,3314,3318,3359,3485-3486,3505-3508,3512-3522,3534-3537,3570-3584,3748,3752-3753,3972,3980-3994,4039,4042,4044-4096,4098-4104,4108,4561,4563,4587-4607,4622-4623,4651,4653,4713,4715,4721,4772-4777,4814-4815,4858-4860,5696-5777,5857-5866,6202,6925-6975,7020,7069-7075,7121-7184,8181,10172
+agentscope-examples/agents/agentscope-chat/src/main/java/io/agentscope/examples/chat/ChatSessions.java
+  s_9f156fea7be74e::t_3681de06d355c3 250
+agentscope-examples/durable/brain-hands/echo-tool/README.en.md
+  s_9f156fea7be74e::t_a5cc71a720789e 28,30,38-39
+agentscope-examples/durable/brain-hands/echo-tool/README.md
+  s_9f156fea7be74e::t_3cfba0d228a31d 27,29,37
+agentscope-examples/durable/brain-hands/echo-tool/src/test/java/io/agentscope/durable/examples/brainhands/echo/EchoRoundTripTest.java
+  s_9f156fea7be74e::t_f7e7d5d3908657 105-106,220-221,226
+agentscope-examples/durable/brain-hands/tool-in-sandbox/README.en.md
+  s_9f156fea7be74e::t_bc67172151d246 38,40,47-48
+agentscope-examples/durable/brain-hands/tool-in-sandbox/README.md
+  s_9f156fea7be74e::t_aef89ca9ec74de 36,38,45
+agentscope-examples/durable/brain-hands/tool-in-sandbox/src/test/java/io/agentscope/durable/examples/brainhands/toolinsandbox/SandboxRoundTripTest.java
+  s_9f156fea7be74e::t_c6ba43360a28bc 160-161,324-325,330
+agentscope-extensions/agentscope-extensions-channel/agentscope-extensions-channel-dingtalk/pom.xml
+  s_9f156fea7be74e::t_77712ca3a42051 57-60
+agentscope-extensions/agentscope-extensions-channel/agentscope-extensions-channel-feishu/pom.xml
+  s_9f156fea7be74e::t_57fccdd0f7f252 57-60
+agentscope-extensions/agentscope-extensions-channel/agentscope-extensions-channel-github/pom.xml
+  s_9f156fea7be74e::t_94fba7ea957a20 57-60
+agentscope-extensions/agentscope-extensions-channel/agentscope-extensions-channel-gitlab/pom.xml
+  s_9f156fea7be74e::t_237661a949bdd9 57-60
+agentscope-extensions/agentscope-extensions-channel/agentscope-extensions-channel-wecom/pom.xml
+  s_9f156fea7be74e::t_b354eb48bdb53b 57-60
+agentscope-extensions/agentscope-extensions-durable-http/src/main/java/io/agentscope/extensions/durable/http/HttpSessionBackend.java
+  s_9f156fea7be74e::t_9a8a92bcc9cbf4 42,64,207,209,334-350,466-473,554-590
+agentscope-extensions/agentscope-extensions-durable-http/src/main/java/io/agentscope/extensions/durable/http/SessionBackendHandler.java
+  s_9f156fea7be74e::t_e981b0377d43ad 43,164,228-233,307-317,357-361,364-370,373-389,413-414
+agentscope-extensions/agentscope-extensions-durable-http/src/test/java/io/agentscope/extensions/durable/http/DurableHttpRecoveryTest.java
+  s_9f156fea7be74e::t_667c5b959c4919 248-250
+agentscope-extensions/agentscope-extensions-durable-http/src/test/java/io/agentscope/extensions/durable/http/DurableHttpTest.java
+  s_9f156fea7be74e::t_7adf1a55dc5110 51,57,640,645,697,890-891,893-896
+agentscope-extensions/agentscope-extensions-durable-http/src/test/java/io/agentscope/extensions/durable/http/PublicHttpBoundaryTest.java
+  s_9f156fea7be74e::t_7a8c389bbed8e5 186-189
+agentscope-extensions/agentscope-extensions-durable-jdbc/src/main/java/io/agentscope/extensions/durable/jdbc/JdbcRecordStore.java
+  s_9f156fea7be74e::t_287d99d32adc95 28,31-32,34,39-44,48-80,214-318,320-330,334,336,338,340,342-420,424-427,429-441,445-452,454,458-462,464-466,469-479,487-492,494-535,541,544-561,563-574,576-578,584-624,627,636-639,649-658,661-675,681-732,749-751,755-756
+agentscope-extensions/agentscope-extensions-durable-jdbc/src/test/java/io/agentscope/extensions/durable/jdbc/BackendAssemblyTest.java
+  s_9f156fea7be74e::t_7b03dc2168bab3 33,35-36,132-134,166-167,169-173,197-198,200-202,223-233,268-273,276-281,297-299,314-315,317-321
+agentscope-extensions/agentscope-extensions-durable-jdbc/src/test/java/io/agentscope/extensions/durable/jdbc/RuntimeHostTest.java
+  s_9f156fea7be74e::t_485512a1a8ecd6 31,583-638
+agentscope-extensions/agentscope-extensions-durable-jdbc/src/test/java/io/agentscope/extensions/durable/jdbc/ScopedWorkStoreTest.java
+  s_9f156fea7be74e::t_9f6bd5d054f196 23,41,88-175,266,268,270-274
+agentscope-extensions/agentscope-extensions-durable-rocketmq/src/main/java/io/agentscope/extensions/durable/rocketmq/RocketMqLoop.java
+  s_9f156fea7be74e::t_fa9fc6d2553cc6 29,41,44,147-183,192-225,239-242
+agentscope-extensions/agentscope-extensions-durable-rocketmq/src/main/java/io/agentscope/extensions/durable/rocketmq/RocketMqRemoteExecutor.java
+  s_9f156fea7be74e::t_30c642bd69e77a 24,111,118,161,163-164
+agentscope-extensions/agentscope-extensions-durable-rocketmq/src/main/java/io/agentscope/extensions/durable/rocketmq/RocketMqStageConsumer.java
+  s_9f156fea7be74e::t_b844c4e968cfb1 18,21,28-32,36,38,41,44-64,81,85,87,92-93,96-97,100-101,110-118,120-136,139,144-145,153,175-178,184
+agentscope-extensions/agentscope-extensions-durable-rocketmq/src/main/java/io/agentscope/extensions/durable/rocketmq/RocketMqTopology.java
+  s_9f156fea7be74e::t_99bdac3dc048e7 22,32-39,50-55,68-82,91,94
+agentscope-extensions/agentscope-extensions-durable-rocketmq/src/main/java/io/agentscope/extensions/durable/rocketmq/RocketMqTurnScheduler.java
+  s_9f156fea7be74e::t_d491adc3a2cb76 23-24,42,45,47,50-56,60,64,66-67,69,77,87-90,100-117,125-175,178-179,182,184-185,191-196,229-234,253-255,270,277-284,302-307,339-367,403,408-410,413-426,428,436,439,504-510,520-528,543-571,573-578,580-583,585,588-594,597,601-603,606,626-633,636,644,651-707,709-737,740-742,792-794
+agentscope-extensions/agentscope-extensions-durable-rocketmq/src/main/java/io/agentscope/extensions/durable/rocketmq/RocketMqWakeups.java
+  s_9f156fea7be74e::t_0d09f1c24ebdab 43,45-46,68,75-76,85-90,93,106,125-128,143-157
+agentscope-extensions/agentscope-extensions-durable-rocketmq/src/main/java/io/agentscope/extensions/durable/rocketmq/RocketMqWorker.java
+  s_9f156fea7be74e::t_5365d69ea4ac3c 219-231,233,426,432-433
+agentscope-extensions/agentscope-extensions-durable-rocketmq/src/test/java/io/agentscope/extensions/durable/rocketmq/RocketMqExecutionTest.java
+  s_9f156fea7be74e::t_53e0464bdc924b 79,282-291
+agentscope-extensions/agentscope-extensions-durable-rocketmq/src/test/java/io/agentscope/extensions/durable/rocketmq/RocketMqTurnSchedulerTest.java
+  s_9f156fea7be74e::t_f17f1015655611 23,25,28,36,44-45,51,53,60,72,76,80-81,86,99-102,104-107,109-112,117-120,124,127-130,146,150,152,173-175,305,323,337-454,477-482,484,514-516,529-793,797-798,833-841,844,851-856,864-869,877-879,886,898-900,904-917,956-964,999-1002,1014-1021,1024,1036-1038,1083-1177,1202-1211,1218,1228-1233,1251
+agentscope-extensions/agentscope-extensions-durable-rocketmq/src/test/java/io/agentscope/extensions/durable/rocketmq/RocketMqWakeupsTest.java
+  s_9f156fea7be74e::t_cd28a2302eb69b 122-161
+agentscope-extensions/agentscope-extensions-model/agentscope-extensions-model-anthropic/src/main/java/io/agentscope/extensions/model/anthropic/AnthropicChatModel.java
+  s_9f156fea7be74e::t_70ee2db11790a5 21,32,40,46,49,83-87,234-235,238,343,352,387-424
+agentscope-extensions/agentscope-extensions-model/agentscope-extensions-model-anthropic/src/main/java/io/agentscope/extensions/model/anthropic/formatter/AnthropicBaseFormatter.java
+  s_9f156fea7be74e::t_a2a316037dca8d 20,68-69,209-212,220,223-224,231,238-253
+agentscope-extensions/agentscope-extensions-model/agentscope-extensions-model-anthropic/src/main/java/io/agentscope/extensions/model/anthropic/formatter/AnthropicJson.java
+  s_9f156fea7be74e::t_96419045c574c7 1-47
+agentscope-extensions/agentscope-extensions-model/agentscope-extensions-model-anthropic/src/main/java/io/agentscope/extensions/model/anthropic/formatter/AnthropicMessageConverter.java
+  s_9f156fea7be74e::t_9c9548814b760c 111,121,200,220-222
+agentscope-extensions/agentscope-extensions-model/agentscope-extensions-model-anthropic/src/main/java/io/agentscope/extensions/model/anthropic/formatter/AnthropicMultiAgentFormatter.java
+  s_9f156fea7be74e::t_959a3db53c0fff 232
+agentscope-extensions/agentscope-extensions-model/agentscope-extensions-model-anthropic/src/main/java/io/agentscope/extensions/model/anthropic/formatter/AnthropicServerToolHelper.java
+  s_9f156fea7be74e::t_e13d29bb1abef1 72-73
+agentscope-extensions/agentscope-extensions-model/agentscope-extensions-model-anthropic/src/main/java/io/agentscope/extensions/model/anthropic/formatter/AnthropicToolsHelper.java
+  s_9f156fea7be74e::t_37bf63c416b7da 24-26,28-30,36,42,45,57-59,196,270-275,277-289,295,297-298,300,302-310,313,316-319,321-323,325,327-332,337-434
+agentscope-extensions/agentscope-extensions-model/agentscope-extensions-model-anthropic/src/test/java/io/agentscope/extensions/model/anthropic/AnthropicChatModelAuthenticationTest.java
+  s_9f156fea7be74e::t_5b587fc63f8c8a 18,21,26,31-32,37,39,45,49,56-59,99-100,131-480,628-637,646
+agentscope-extensions/agentscope-extensions-model/agentscope-extensions-model-anthropic/src/test/java/io/agentscope/extensions/model/anthropic/AnthropicChatModelCancellationTest.java
+  s_9f156fea7be74e::t_df737227ab20f3 1-167
+agentscope-extensions/agentscope-extensions-model/agentscope-extensions-model-anthropic/src/test/java/io/agentscope/extensions/model/anthropic/AnthropicChatModelSchedulingTest.java
+  s_9f156fea7be74e::t_8a1a4f190cd6b1 1-235
+agentscope-extensions/agentscope-extensions-model/agentscope-extensions-model-anthropic/src/test/java/io/agentscope/extensions/model/anthropic/AnthropicModelProviderTest.java
+  s_9f156fea7be74e::t_19f228b0864b72 28,35,86-121
+agentscope-extensions/agentscope-extensions-model/agentscope-extensions-model-anthropic/src/test/java/io/agentscope/extensions/model/anthropic/formatter/AnthropicCacheControlTest.java
+  s_9f156fea7be74e::t_3eedbf18b86c61 61,79,110,115,119,129-139,144-149,153,161-168,172,197,205-213,217,227-233,242,366
+agentscope-extensions/agentscope-extensions-model/agentscope-extensions-model-anthropic/src/test/java/io/agentscope/extensions/model/anthropic/formatter/AnthropicChatFormatterTest.java
+  s_9f156fea7be74e::t_0142be20d9a482 189-194,222-227,245-250,261-266,277-282,293-297,306-311,341-346,374-379,402-407,427-432,497,519,534,557,597,607,623,634,642
+agentscope-extensions/agentscope-extensions-model/agentscope-extensions-model-anthropic/src/test/java/io/agentscope/extensions/model/anthropic/formatter/AnthropicClientToolSearchTest.java
+  s_9f156fea7be74e::t_bddc1ea13605c8 55,87,107
+agentscope-extensions/agentscope-extensions-model/agentscope-extensions-model-anthropic/src/test/java/io/agentscope/extensions/model/anthropic/formatter/AnthropicMessageConverterTest.java
+  s_9f156fea7be74e::t_b3916b53f15869 23-24,42,85-86,92-110,132,199,260,284,305,330,369,410,442,471,502,615,622,652,654,687,692,708-709,730,755,782,891,912,986,1039,1084,1127,1136
+agentscope-extensions/agentscope-extensions-model/agentscope-extensions-model-anthropic/src/test/java/io/agentscope/extensions/model/anthropic/formatter/AnthropicMultiAgentFormatterGroundTruthTest.java
+  s_9f156fea7be74e::t_0d7d4d8de82e35 489
+agentscope-extensions/agentscope-extensions-model/agentscope-extensions-model-anthropic/src/test/java/io/agentscope/extensions/model/anthropic/formatter/AnthropicResponseParserTest.java
+  s_9f156fea7be74e::t_e23e98384f3108 189
+agentscope-extensions/agentscope-extensions-model/agentscope-extensions-model-anthropic/src/test/java/io/agentscope/extensions/model/anthropic/formatter/AnthropicToolsHelperTest.java
+  s_9f156fea7be74e::t_e78d8c2624aefc 23-29,32-33,35,38,56-182,190-193,195,217-219,632,637,644,649,669,674-675,683,689-690,697-698,704,745,750,809,820-821,828-829,834-835,842,848
+agentscope-extensions/agentscope-extensions-model/agentscope-extensions-model-dashscope/src/main/java/io/agentscope/extensions/model/dashscope/DashScopeChatModel.java
+  s_9f156fea7be74e::t_989bdcdd7cc1e4 35,84-88,705,918-922
+agentscope-extensions/agentscope-extensions-model/agentscope-extensions-model-gemini/src/main/java/io/agentscope/extensions/model/gemini/GeminiChatModel.java
+  s_9f156fea7be74e::t_58f20f0c71f952 88-92
+agentscope-extensions/agentscope-extensions-model/agentscope-extensions-model-ollama/src/main/java/io/agentscope/extensions/model/ollama/OllamaChatModel.java
+  s_9f156fea7be74e::t_54e0973307a89a 32,133-137,355,463-467
+agentscope-extensions/agentscope-extensions-model/agentscope-extensions-model-openai-official/src/main/java/io/agentscope/extensions/model/openaiofficial/OpenAIResponsesChatModel.java
+  s_9f156fea7be74e::t_b54f5ba61ccd59 100-104
+agentscope-extensions/agentscope-extensions-model/agentscope-extensions-model-openai/src/main/java/io/agentscope/extensions/model/openai/OpenAIChatModel.java
+  s_9f156fea7be74e::t_56352c822d012c 36,108-112,434,452,626,633
+agentscope-extensions/agentscope-extensions-model/agentscope-extensions-model-openai/src/test/java/io/agentscope/extensions/model/openai/OpenAIChatModelStreamingRetryTest.java
+  s_9f156fea7be74e::t_4aa472a2a70233 33,83-89
+agentscope-extensions/agentscope-extensions-protocol/agentscope-extensions-agui/src/main/java/io/agentscope/core/agui/processor/AgentResolver.java
+  s_9f156fea7be74e::t_ec2311c64b52de 58,60
+agentscope-extensions/agentscope-extensions-protocol/agentscope-extensions-agui/src/main/java/io/agentscope/core/agui/processor/AguiRequestProcessor.java
+  s_9f156fea7be74e::t_ab6cbab5631486 46,174
+agentscope-extensions/agentscope-extensions-protocol/agentscope-extensions-agui/src/test/java/io/agentscope/core/agui/processor/AguiRequestProcessorTest.java
+  s_9f156fea7be74e::t_3a9f9ec0c45f66 702,710-715,720,732-734
+agentscope-extensions/agentscope-extensions-sandbox/agentscope-extensions-sandbox-kubernetes/pom.xml
+  s_9f156fea7be74e::t_b837e6891201ca 43-52
+agentscope-extensions/agentscope-spring-boot-starters/agentscope-dashscope-spring-boot-starter/src/main/java/io/agentscope/spring/boot/dashscope/DashScopeProperties.java
+  s_9f156fea7be74e::t_3dd2c19e301e05 31,52,54
+agentscope-extensions/agentscope-spring-boot-starters/agentscope-dashscope-spring-boot-starter/src/test/java/io/agentscope/spring/boot/dashscope/DashScopeAutoConfigurationTest.java
+  s_9f156fea7be74e::t_f64e9bc4c297b6 59,61,67
+agentscope-harness/src/main/java/io/agentscope/harness/agent/HarnessAgent.java
+  s_9f156fea7be74e::t_a53270fe950ff1 1597,2405-2413,2919-2929,3034,3039,3180-3185,3502
+agentscope-harness/src/main/java/io/agentscope/harness/agent/context/HarnessContextBuilder.java
+  s_9f156fea7be74e::t_de316a898a0ec3 19,46,146-147,184-189
+agentscope-harness/src/main/java/io/agentscope/harness/agent/filesystem/AbstractFilesystem.java
+  s_9f156fea7be74e::t_ce368a896f4693 31,46-50
+agentscope-harness/src/main/java/io/agentscope/harness/agent/filesystem/BakedContextFilesystem.java
+  s_9f156fea7be74e::t_96d9dd1d22e9da 31,45-49
+agentscope-harness/src/main/java/io/agentscope/harness/agent/filesystem/CompositeFilesystem.java
+  s_9f156fea7be74e::t_57ab5e067b6ee8 35,38,41,69-83
+agentscope-harness/src/main/java/io/agentscope/harness/agent/filesystem/OverlayFilesystem.java
+  s_9f156fea7be74e::t_bda668fa1a9bcc 35,59-63
+agentscope-harness/src/main/java/io/agentscope/harness/agent/filesystem/remote/RemoteFilesystem.java
+  s_9f156fea7be74e::t_bc83ac24f003fb 49,67-71
+agentscope-harness/src/main/java/io/agentscope/harness/agent/filesystem/remote/store/BaseStore.java
+  s_9f156fea7be74e::t_d4bdb6d3c2892d 20,29-33
+agentscope-harness/src/main/java/io/agentscope/harness/agent/gateway/HarnessGateway.java
+  s_9f156fea7be74e::t_d87c420bebe773 358,387-388,515,529,553-567,599
+agentscope-harness/src/main/java/io/agentscope/harness/agent/memory/compaction/ConversationCompactor.java
+  s_9f156fea7be74e::t_28e79dede9ad77 76-79,811-815,858-861,880-881,887
+agentscope-harness/src/main/java/io/agentscope/harness/agent/middleware/WorkspaceContextMiddleware.java
+  s_9f156fea7be74e::t_458400910db6c6 19,45-46,226-245
+agentscope-harness/src/test/java/io/agentscope/harness/agent/gateway/HarnessGatewayRuntimeContextMergeTest.java
+  s_9f156fea7be74e::t_883726443188f9 19,33-34,36,42-45,48,50,53-54,218-383
+agentscope-harness/src/test/java/io/agentscope/harness/agent/memory/compaction/ConversationCompactorPruneTest.java
+  s_9f156fea7be74e::t_a0802d9fea4e1b 35,128-131,202-205,303-305,344-350,356-502
+agentscope-harness/src/test/java/io/agentscope/harness/agent/middleware/WorkspaceContextMiddlewareSandboxPromptTest.java
+  s_9f156fea7be74e::t_587353f660c084 176
+docs/dev/en/docs/building-blocks/tool.md
+  s_9f156fea7be74e::t_382ccfa69e3469 409,424-426
+docs/dev/en/docs/harness/durable.md
+  s_9f156fea7be74e::t_3f9da3db2fc4bd 100-119,122-129,131,154-159,161-165,167-169,193-194,288,362-364,367,369-371,377,482,487,504-511,664-665,667,669,677-678,730-737,739-752,754-755,759-765,773,998-1001,1028-1032,1079,1115-1119,1131-1133,1135,1186,1384-1388
+docs/dev/en/integration/model/anthropic.md
+  s_9f156fea7be74e::t_496eccfdc47a4e 43-76
+docs/dev/en/integration/model/dashscope.md
+  s_9f156fea7be74e::t_749d170163802b 62-64
+docs/dev/en/integration/model/openai.md
+  s_9f156fea7be74e::t_09760f1dd3cda8 45,47
+docs/dev/en/integration/protocol/agui.md
+  s_9f156fea7be74e::t_034191855c7291 75-76,263-309
+docs/dev/zh/docs/building-blocks/tool.md
+  s_9f156fea7be74e::t_247390fa308367 409,424-426
+docs/dev/zh/docs/harness/durable.md
+  s_9f156fea7be74e::t_9a054b43e00b73 88-102,105-108,110,130,132-134,136-138,140-141,162,242,313-314,316,318-319,324,418,423,439-443,580-581,583,585,593-594,641-652,654,657,660-664,671,863-865,890-893,962-965,974-975,977,1016,1182-1185,1199-1200
+docs/dev/zh/integration/model/anthropic.md
+  s_9f156fea7be74e::t_2f01690e346919 43-70
+docs/dev/zh/integration/model/dashscope.md
+  s_9f156fea7be74e::t_29b16400d9ba5b 62-64
+docs/dev/zh/integration/model/openai.md
+  s_9f156fea7be74e::t_5bdeaaab525d1f 45,47
+docs/dev/zh/integration/protocol/agui.md
+  s_9f156fea7be74e::t_746926d356b534 75-76,262-308
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "6ec76fc9247aae6ae46c278fbee001df193ad697",
+  "prompts": {},
+  "sessions": {
+    "s_9f156fea7be74e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23003-3d90-7942-93af-229c5981da8a",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "hanmo1 <hanmo1@lenovo.com>"
+    }
+  }
+}
